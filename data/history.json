@@ -1181,5 +1181,75 @@
         "quantity": 1
       }
     ]
+  },
+  {
+    "timestamp": "2025-09-08T11:11:23.899750",
+    "target_amount": 500.0,
+    "actual_amount": 503.0,
+    "menu_items": [
+      {
+        "name": "臭桂鱼",
+        "price": 119.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "牛杂火锅",
+        "price": 58.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸菜小笋",
+        "price": 29.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "红烧鸡腰",
+        "price": 68.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅河蚌肉",
+        "price": 48.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "羊肉火锅",
+        "price": 88.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蚂蚁上树",
+        "price": 26.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "青椒炒猪皮",
+        "price": 39.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "荷塘小炒",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      }
+    ]
   }
 ]
