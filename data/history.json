@@ -1,0 +1,1185 @@
+[
+  {
+    "timestamp": "2025-09-08T09:52:00.926227",
+    "target_amount": 5000.0,
+    "actual_amount": 4994.0,
+    "menu_items": [
+      {
+        "name": "泡椒牛蛙",
+        "price": 68.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "千岛湖大白条",
+        "price": 59.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "椒盐小酥肉",
+        "price": 38.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "牛气冲天",
+        "price": 298.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "铁板蛏子",
+        "price": 48.0,
+        "category": "明档",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "鸡米花",
+        "price": 28.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蛤蜊蒸蛋",
+        "price": 29.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "牛杂火锅",
+        "price": 58.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "螺丝烧鸡爪",
+        "price": 59.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "芹菜炒鱿鱼",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "咸味拼盘",
+        "price": 58.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "十三香龙虾",
+        "price": 100.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "泡椒炒地衣",
+        "price": 32.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "香椿炒鸡蛋",
+        "price": 36.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅手撕包菜",
+        "price": 29.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "黄鸭叫",
+        "price": 68.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸菜小笋",
+        "price": 29.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "大蒜叶炒安化腊肉",
+        "price": 59.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "藠头炒腊肉",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "藜蒿炒腊肉",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "玉米松子",
+        "price": 24.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "香干炒芹菜",
+        "price": 28.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "洋葱炒土豆",
+        "price": 28.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蚂蚁上树",
+        "price": 26.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅鸭杂",
+        "price": 42.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蒜泥龙虾",
+        "price": 100.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸菜毛豆",
+        "price": 36.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "大头菜炒腊肉",
+        "price": 39.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "油豆腐煲",
+        "price": 28.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "剁椒鱼头",
+        "price": 99.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅腊鸡",
+        "price": 68.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "煎豆腐",
+        "price": 29.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "莴笋干腊肉",
+        "price": 48.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸菜黑鱼",
+        "price": 68.0,
+        "category": "水煮系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "大盘山药",
+        "price": 38.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "开胃鱼头小份",
+        "price": 59.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "扣肉夹馍",
+        "price": 48.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "红辣椒猪嘴巴",
+        "price": 48.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "青椒小鱼虾",
+        "price": 42.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "鱼羊一锅鲜",
+        "price": 128.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "咸蛋黄玉米粒",
+        "price": 28.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "水煮草鱼",
+        "price": 60.0,
+        "category": "水煮系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "樟树港辣椒炒肉",
+        "price": 39.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "香辣扇子骨",
+        "price": 78.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "农家铁锅鸡",
+        "price": 48.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅笋",
+        "price": 48.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅羊杂",
+        "price": 48.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "爆炒牛筋",
+        "price": 58.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "韭菜炒螺丝肉",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "臭桂鱼",
+        "price": 119.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "剁椒芋艿",
+        "price": 36.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "铁板水晶粉丝",
+        "price": 29.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅河蚌肉",
+        "price": 48.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蟹皇粉丝",
+        "price": 38.0,
+        "category": "明档",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "毛氏红烧肉",
+        "price": 58.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "桑拿沸腾黑鱼",
+        "price": 98.0,
+        "category": "水煮系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "秘制老鸭",
+        "price": 78.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "羊肉炖粉条",
+        "price": 88.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅土豆",
+        "price": 32.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "红烧芋艿",
+        "price": 28.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "秘制鸭头",
+        "price": 36.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸汤黄牛肉",
+        "price": 88.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸辣脆肚",
+        "price": 68.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸辣鸡胗",
+        "price": 38.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "桑拿沸腾草鱼",
+        "price": 78.0,
+        "category": "水煮系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸辣腰花",
+        "price": 58.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "观音菜",
+        "price": 22.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "豆芽炒韭菜",
+        "price": 18.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "炒扁豆",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "柴火南瓜",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酸辣土豆丝",
+        "price": 18.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "炒油麦菜",
+        "price": 22.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "茄子豆角",
+        "price": 24.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "茼蒿菜",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "炒豆苗",
+        "price": 22.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "红薯叶杆子",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干煸四季豆",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "上汤娃娃菜",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "炒豆芽",
+        "price": 22.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "香菇青菜",
+        "price": 22.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "清炒芦笋",
+        "price": 32.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蒜泥苋菜",
+        "price": 23.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "怡香冬瓜",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "青团",
+        "price": 28.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "三鲜蒸饺",
+        "price": 32.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "米饭",
+        "price": 2.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "阳春面",
+        "price": 12.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "煎饺",
+        "price": 28.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "酒酿丸子",
+        "price": 18.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "红糖发糕",
+        "price": 22.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "长寿面",
+        "price": 18.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "外婆菜蛋炒饭",
+        "price": 23.0,
+        "category": "主食点心",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "野菌焖猪肚",
+        "price": 68.0,
+        "category": "汤羹系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "白切盐焗鸡半只",
+        "price": 35.0,
+        "category": "精美凉菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "醋泡木耳",
+        "price": 18.0,
+        "category": "精美凉菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "小可乐",
+        "price": 5.0,
+        "category": "饮料",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "老酸奶",
+        "price": 18.0,
+        "category": "饮料",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "泰式椰汁",
+        "price": 25.0,
+        "category": "饮料",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "王老吉",
+        "price": 6.0,
+        "category": "饮料",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "NFC苹果汁",
+        "price": 16.0,
+        "category": "饮料",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蜜瓜酸奶",
+        "price": 12.0,
+        "category": "饮料",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "大窑冰畅",
+        "price": 7.0,
+        "category": "饮料",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "矿泉水",
+        "price": 3.0,
+        "category": "饮料",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "阿拉老酒5年",
+        "price": 28.0,
+        "category": "老酒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "52度小糊涂仙250ml",
+        "price": 98.0,
+        "category": "白酒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "清蒸鳗干",
+        "price": 48.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "湘味螺丝",
+        "price": 29.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "香芋蒸排骨",
+        "price": 48.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "辣仔鸡",
+        "price": 46.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "小炒黄牛肉",
+        "price": 59.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "粉蒸肉",
+        "price": 48.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "水蒸蛋",
+        "price": 26.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蒜蓉粉丝扇贝",
+        "price": 8.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-08T09:56:05.147593",
+    "target_amount": 60.0,
+    "actual_amount": 56.0,
+    "menu_items": [
+      {
+        "name": "白辣椒炒风吹肉",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蒜蓉粉丝扇贝",
+        "price": 8.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-08T09:56:05.314254",
+    "target_amount": 60.0,
+    "actual_amount": 60.0,
+    "menu_items": [
+      {
+        "name": "大蒜叶炒土猪肉",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蒜蓉粉丝生蚝",
+        "price": 12.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-08T09:56:09.065070",
+    "target_amount": 600.0,
+    "actual_amount": 605.0,
+    "menu_items": [
+      {
+        "name": "鸭脚筋",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "清蒸鳗干",
+        "price": 48.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "水白虾",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "小炒黄牛肉",
+        "price": 59.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "羊肉火锅",
+        "price": 88.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅千页豆腐",
+        "price": 32.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "红煨牛鞭",
+        "price": 88.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "木桶猪脚",
+        "price": 48.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "玉米松子",
+        "price": 24.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "红烧鸡腰",
+        "price": 68.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "外婆菜肉末",
+        "price": 28.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蚂蚁上树",
+        "price": 26.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-08T09:56:24.481407",
+    "target_amount": 600.0,
+    "actual_amount": 604.0,
+    "menu_items": [
+      {
+        "name": "油豆腐煲",
+        "price": 28.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "香干炒芹菜",
+        "price": 28.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "鱼杂火锅",
+        "price": 68.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "鸦片鱼头",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "铁锅牛筋",
+        "price": 68.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "双椒鱼头小份",
+        "price": 59.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "冬笋炒腊肉",
+        "price": 68.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "鲫鱼",
+        "price": 38.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "糯米珍珠藕丸",
+        "price": 32.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "攸县香干炒腊肉",
+        "price": 39.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "萝卜干炒五花肉",
+        "price": 42.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅小笋",
+        "price": 42.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "红薯叶",
+        "price": 22.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "炒油麦菜",
+        "price": 22.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-08T09:56:25.415505",
+    "target_amount": 600.0,
+    "actual_amount": 604.0,
+    "menu_items": [
+      {
+        "name": "剁椒鱼头",
+        "price": 99.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "多宝鱼",
+        "price": 88.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅鱿鱼须",
+        "price": 58.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "大盘花菜",
+        "price": 29.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "霸王肘子",
+        "price": 88.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "桑拿沸腾草鱼",
+        "price": 78.0,
+        "category": "水煮系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "水煮草鱼",
+        "price": 60.0,
+        "category": "水煮系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "泡椒牛蛙",
+        "price": 68.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "秘制鸭头",
+        "price": 36.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-08T10:08:02.435011",
+    "target_amount": 455.0,
+    "actual_amount": 460.0,
+    "menu_items": [
+      {
+        "name": "卜豆角炒藕丁",
+        "price": 29.0,
+        "category": "精品小炒",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "桑拿沸腾草鱼",
+        "price": 78.0,
+        "category": "水煮系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "蚕豆煲",
+        "price": 28.0,
+        "category": "明档",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅小笋",
+        "price": 42.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "大盘羊排",
+        "price": 88.0,
+        "category": "特别推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "双椒鱼头小份",
+        "price": 59.0,
+        "category": "营养蒸菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "干锅千页豆腐",
+        "price": 32.0,
+        "category": "锅仔系列",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "水白虾",
+        "price": 48.0,
+        "category": "热烈推荐",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "大白菜炒油渣",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      },
+      {
+        "name": "怡香冬瓜",
+        "price": 28.0,
+        "category": "蔬菜",
+        "per_person": false,
+        "quantity": 1
+      }
+    ]
+  }
+]

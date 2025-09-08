@@ -1,0 +1,2022 @@
+[
+  {
+    "name": "玉米汁",
+    "price": 38.0,
+    "category": "现榨热饮"
+  },
+  {
+    "name": "爽口黑鱼皮",
+    "price": 18.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "红油猪耳朵",
+    "price": 32.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "麻辣黑鸡爪",
+    "price": 28.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "椒麻鸡",
+    "price": 28.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "生鸡蛋",
+    "price": 2.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "海带丝",
+    "price": 12.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "酱板鸭整只",
+    "price": 56.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "香菜拌牛肉",
+    "price": 32.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "酱板鸭半只",
+    "price": 28.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "蒜泥黄瓜",
+    "price": 16.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "皮蛋豆腐",
+    "price": 12.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "剁椒皮蛋",
+    "price": 20.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "花生米",
+    "price": 12.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "蕨根粉",
+    "price": 18.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "醋泡木耳",
+    "price": 18.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "沾酱小青瓜",
+    "price": 18.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "老醋海蜇头",
+    "price": 28.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "香辣嫩仔鱼",
+    "price": 24.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "凉爽海草",
+    "price": 16.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "夫妻肺片",
+    "price": 28.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "双椒鱼头",
+    "price": 99.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "铁板大虾",
+    "price": 52.0,
+    "category": "明档"
+  },
+  {
+    "name": "蟹皇粉丝",
+    "price": 38.0,
+    "category": "明档"
+  },
+  {
+    "name": "蒜蓉粉丝扇贝",
+    "price": 8.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "粉蒸肉",
+    "price": 48.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "蚕豆煲",
+    "price": 28.0,
+    "category": "明档"
+  },
+  {
+    "name": "腊味合蒸",
+    "price": 48.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "扣肉夹馍",
+    "price": 48.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "糯米排骨",
+    "price": 48.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "蛤蜊蒸蛋",
+    "price": 29.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "开胃鱼头",
+    "price": 99.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "剁椒鱼头",
+    "price": 99.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "野菌焖猪肚",
+    "price": 68.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "毛氏红烧肉",
+    "price": 58.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "炭烤羊排",
+    "price": 148.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "霸王肘子",
+    "price": 88.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "鸿运当头",
+    "price": 89.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "木桶猪脚",
+    "price": 48.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "铁板牛肉",
+    "price": 49.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "香辣烫毛肚",
+    "price": 78.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "木桶鸡翅",
+    "price": 48.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "大盘羊排",
+    "price": 88.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "臭桂鱼",
+    "price": 119.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "茶油牛肉",
+    "price": 58.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "香辣烤鱼",
+    "price": 78.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "滋补外塘甲鱼",
+    "price": 98.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "跳水鱼",
+    "price": 69.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "腐竹炖荷包蛋",
+    "price": 32.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "桑拿沸腾黑鱼",
+    "price": 98.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "桑拿沸腾草鱼",
+    "price": 78.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "酸菜草鱼",
+    "price": 60.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "水煮肉片",
+    "price": 48.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "水煮草鱼",
+    "price": 60.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "水煮黑鱼",
+    "price": 68.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "水煮牛肉",
+    "price": 52.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "酸菜黑鱼",
+    "price": 68.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "毛血旺",
+    "price": 48.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "红烧猪脚",
+    "price": 49.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "铁锅牛筋",
+    "price": 68.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "干锅烟笋腊肉",
+    "price": 48.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "干锅鸭杂",
+    "price": 42.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "砂锅小泥鳅",
+    "price": 68.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "干锅鱿鱼须",
+    "price": 58.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "大盘花菜",
+    "price": 29.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "农家铁锅鸡",
+    "price": 48.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "全家福",
+    "price": 78.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "羊肉炖粉条",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "干锅手撕包菜",
+    "price": 29.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "砂锅腊猪脚",
+    "price": 68.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "鱼杂火锅",
+    "price": 68.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "干锅羊杂",
+    "price": 48.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "农家锅巴",
+    "price": 36.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "泥鳅粉皮荷包蛋",
+    "price": 49.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "干锅石门肥肠",
+    "price": 49.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "干锅土豆",
+    "price": 32.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "干锅千页豆腐",
+    "price": 32.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "干锅茶树菇",
+    "price": 48.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "上汤娃娃菜",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "长沙臭豆腐",
+    "price": 32.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "大蒜叶炒安化腊肉",
+    "price": 59.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "爆炒牛筋",
+    "price": 58.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "洋葱炒土豆",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "白辣椒炒腊肉",
+    "price": 48.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "茄子煲",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "咸蛋黄玉米粒",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "煎豆腐",
+    "price": 29.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "鸡蛋饼",
+    "price": 26.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "蚂蚁上树",
+    "price": 26.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "酸矶菜焖油渣",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "西红柿炒鸡蛋",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "红辣椒猪嘴巴",
+    "price": 48.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "青椒小鱼虾",
+    "price": 42.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "永州血鸭",
+    "price": 78.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "外婆菜肉末",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "铁板豆腐",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "香菇青菜",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "酸辣土豆丝",
+    "price": 18.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "手撕包菜",
+    "price": 19.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "荷塘小炒",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "茄子豆角",
+    "price": 24.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "铁板水晶粉丝",
+    "price": 29.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "砂锅小青瓜",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "湘味螺丝",
+    "price": 29.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "樟树港辣椒炒肉",
+    "price": 39.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "干锅娃娃菜",
+    "price": 29.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "香辣对虾",
+    "price": 58.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "酸辣鸡胗",
+    "price": 38.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "玉米松子",
+    "price": 24.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "干煸四季豆",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "莴笋干腊肉",
+    "price": 48.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "香辣鸭头4个",
+    "price": 36.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "辣仔鸡",
+    "price": 46.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "小炒黄牛肉",
+    "price": 59.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "清炒苦瓜",
+    "price": 26.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "雪里红肉沫",
+    "price": 27.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "炒豆苗",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "炒青菜",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "炒油麦菜",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "油炸冰激凌",
+    "price": 29.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "红糖发糕",
+    "price": 22.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "艾叶粑粑",
+    "price": 18.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "菜泡饭",
+    "price": 17.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "长寿面",
+    "price": 18.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "白煮面",
+    "price": 12.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "阳春面",
+    "price": 12.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "油炸馒头",
+    "price": 18.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "外婆菜蛋炒饭",
+    "price": 23.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "奶油馒头",
+    "price": 16.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "南瓜饼",
+    "price": 18.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "地瓜丸",
+    "price": 18.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "酒酿丸子",
+    "price": 18.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "窝窝头",
+    "price": 18.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "西湖牛肉羹",
+    "price": 28.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "酸菜鸭血汤",
+    "price": 19.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "青瓜皮蛋汤",
+    "price": 19.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "紫菜蛋花汤",
+    "price": 19.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "油渣芋艿羹",
+    "price": 28.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "鱼头豆腐汤",
+    "price": 88.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "玉米筒骨汤",
+    "price": 48.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "榨菜肉丝汤",
+    "price": 19.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "西红柿蛋汤",
+    "price": 19.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "海带筒骨汤",
+    "price": 48.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "蟹黄豆腐羹",
+    "price": 28.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "加工费",
+    "price": 30.0,
+    "category": "饮料"
+  },
+  {
+    "name": "椰树椰汁大瓶",
+    "price": 25.0,
+    "category": "饮料"
+  },
+  {
+    "name": "光明渴酸奶",
+    "price": 20.0,
+    "category": "饮料"
+  },
+  {
+    "name": "椰汁小瓶",
+    "price": 9.0,
+    "category": "饮料"
+  },
+  {
+    "name": "小可乐",
+    "price": 5.0,
+    "category": "饮料"
+  },
+  {
+    "name": "小雪碧",
+    "price": 5.0,
+    "category": "饮料"
+  },
+  {
+    "name": "红牛",
+    "price": 10.0,
+    "category": "饮料"
+  },
+  {
+    "name": "旺仔",
+    "price": 6.0,
+    "category": "饮料"
+  },
+  {
+    "name": "王老吉",
+    "price": 6.0,
+    "category": "饮料"
+  },
+  {
+    "name": "大雪碧",
+    "price": 10.0,
+    "category": "饮料"
+  },
+  {
+    "name": "大可乐",
+    "price": 10.0,
+    "category": "饮料"
+  },
+  {
+    "name": "大酷儿",
+    "price": 12.0,
+    "category": "饮料"
+  },
+  {
+    "name": "餐位",
+    "price": 1.0,
+    "category": "饮料"
+  },
+  {
+    "name": "湿巾",
+    "price": 1.0,
+    "category": "饮料"
+  },
+  {
+    "name": "米饭",
+    "price": 2.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "打包碗小",
+    "price": 1.0,
+    "category": "饮料"
+  },
+  {
+    "name": "打包碗大",
+    "price": 2.0,
+    "category": "饮料"
+  },
+  {
+    "name": "矿泉水",
+    "price": 3.0,
+    "category": "饮料"
+  },
+  {
+    "name": "老村长",
+    "price": 68.0,
+    "category": "白酒"
+  },
+  {
+    "name": "会稽山1743",
+    "price": 58.0,
+    "category": "老酒"
+  },
+  {
+    "name": "纯粮食酒",
+    "price": 75.0,
+    "category": "白酒"
+  },
+  {
+    "name": "雪花勇闯天涯",
+    "price": 7.0,
+    "category": "啤酒"
+  },
+  {
+    "name": "喜力啤酒",
+    "price": 10.0,
+    "category": "啤酒"
+  },
+  {
+    "name": "老白干小瓶",
+    "price": 10.0,
+    "category": "白酒"
+  },
+  {
+    "name": "52度小糊涂仙500ml",
+    "price": 188.0,
+    "category": "白酒"
+  },
+  {
+    "name": "52度小糊涂仙250ml",
+    "price": 98.0,
+    "category": "白酒"
+  },
+  {
+    "name": "精品伊利52度500ml",
+    "price": 108.0,
+    "category": "白酒"
+  },
+  {
+    "name": "口子窖",
+    "price": 148.0,
+    "category": "白酒"
+  },
+  {
+    "name": "36度伊利500ml",
+    "price": 68.0,
+    "category": "白酒"
+  },
+  {
+    "name": "小劲酒125ml",
+    "price": 22.0,
+    "category": "白酒"
+  },
+  {
+    "name": "江小白",
+    "price": 22.0,
+    "category": "白酒"
+  },
+  {
+    "name": "毛铺金荞",
+    "price": 108.0,
+    "category": "白酒"
+  },
+  {
+    "name": "毛铺黑荞",
+    "price": 168.0,
+    "category": "白酒"
+  },
+  {
+    "name": "杨梅酒",
+    "price": 75.0,
+    "category": "白酒"
+  },
+  {
+    "name": "药酒",
+    "price": 100.0,
+    "category": "白酒"
+  },
+  {
+    "name": "牛栏山45度375ml",
+    "price": 25.0,
+    "category": "白酒"
+  },
+  {
+    "name": "干红108",
+    "price": 108.0,
+    "category": "红酒"
+  },
+  {
+    "name": "阿拉老酒5年",
+    "price": 28.0,
+    "category": "老酒"
+  },
+  {
+    "name": "阿拉老酒8年",
+    "price": 58.0,
+    "category": "老酒"
+  },
+  {
+    "name": "会稽山5年",
+    "price": 28.0,
+    "category": "老酒"
+  },
+  {
+    "name": "白糯米酒",
+    "price": 18.0,
+    "category": "白酒"
+  },
+  {
+    "name": "雪花纯生",
+    "price": 10.0,
+    "category": "啤酒"
+  },
+  {
+    "name": "小百威",
+    "price": 10.0,
+    "category": "啤酒"
+  },
+  {
+    "name": "蒜香排骨",
+    "price": 48.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "清蒸鳗干",
+    "price": 48.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "碳烤湄公鱼",
+    "price": 88.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "蛋炒饭",
+    "price": 23.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "鹿茸酒",
+    "price": 22.0,
+    "category": "白酒"
+  },
+  {
+    "name": "牛气冲天",
+    "price": 298.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "水蒸蛋",
+    "price": 26.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "湖藕炖排骨",
+    "price": 48.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "清炒莴笋",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "牛杂火锅",
+    "price": 58.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "柴火南瓜",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "泰式椰汁",
+    "price": 25.0,
+    "category": "饮料"
+  },
+  {
+    "name": "张裕",
+    "price": 128.0,
+    "category": "红酒"
+  },
+  {
+    "name": "郎酒480ml",
+    "price": 88.0,
+    "category": "白酒"
+  },
+  {
+    "name": "红薯叶",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "清炒丝瓜",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "酸菜米豆腐",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "香辣扇子骨",
+    "price": 78.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "糯米珍珠藕丸",
+    "price": 32.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "开胃毛豆",
+    "price": 15.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "水煮花生",
+    "price": 15.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "白切盐焗鸡半只",
+    "price": 35.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "白切盐焗鸡整只",
+    "price": 68.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "干锅河蚌肉",
+    "price": 48.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "糖醋小酥肉",
+    "price": 38.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "椒盐小酥肉",
+    "price": 38.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "怡香冬瓜",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "擂辣椒皮蛋",
+    "price": 28.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "老雪花",
+    "price": 15.0,
+    "category": "啤酒"
+  },
+  {
+    "name": "小郎酒100ml",
+    "price": 25.0,
+    "category": "白酒"
+  },
+  {
+    "name": "泸州老窖52度500mⅠ",
+    "price": 128.0,
+    "category": "白酒"
+  },
+  {
+    "name": "鱼羊一锅鲜",
+    "price": 128.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "黄鸭叫",
+    "price": 68.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "盘鳝",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "茼蒿菜",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "菠菜",
+    "price": 24.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "生菜",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "炒南瓜丝",
+    "price": 26.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "咸蛋黄南瓜",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "丽春6年",
+    "price": 30.0,
+    "category": "老酒"
+  },
+  {
+    "name": "红菜苔",
+    "price": 26.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "丽春（基酒十年）",
+    "price": 58.0,
+    "category": "老酒"
+  },
+  {
+    "name": "香肠荷兰豆",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "空心菜",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "光明椰子牛乳",
+    "price": 35.0,
+    "category": "饮料"
+  },
+  {
+    "name": "苋菜煮皮蛋",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "蒜泥龙虾",
+    "price": 100.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "汾酒42度",
+    "price": 68.0,
+    "category": "白酒"
+  },
+  {
+    "name": "汾酒53度",
+    "price": 78.0,
+    "category": "白酒"
+  },
+  {
+    "name": "十三香龙虾",
+    "price": 100.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "NFC苹果汁",
+    "price": 16.0,
+    "category": "饮料"
+  },
+  {
+    "name": "NFC橙汁",
+    "price": 16.0,
+    "category": "饮料"
+  },
+  {
+    "name": "NFC西柚汁",
+    "price": 16.0,
+    "category": "饮料"
+  },
+  {
+    "name": "NFC葡萄汁",
+    "price": 16.0,
+    "category": "饮料"
+  },
+  {
+    "name": "韭菜炒螺丝肉",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "梅干菜炒苦瓜",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "餐巾纸",
+    "price": 2.0,
+    "category": "饮料"
+  },
+  {
+    "name": "羊肉火锅",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "酸辣脆肚",
+    "price": 68.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "狗肉火锅",
+    "price": 98.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "泉水鱼",
+    "price": 68.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "芋奶炖牛腩",
+    "price": 68.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "蒜蓉粉丝娃娃菜",
+    "price": 28.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "砂锅土鸡",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "大窑橙诺",
+    "price": 7.0,
+    "category": "饮料"
+  },
+  {
+    "name": "大窑嘉宾",
+    "price": 7.0,
+    "category": "饮料"
+  },
+  {
+    "name": "大窑荔爱",
+    "price": 7.0,
+    "category": "饮料"
+  },
+  {
+    "name": "鲫鱼",
+    "price": 38.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "浓汤萝卜丝",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "大头菜炒腊肉",
+    "price": 39.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "卜豆角炒藕丁",
+    "price": 29.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "砂锅风吹鹅肉",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "白辣椒炒风吹肉",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "咸味拼盘",
+    "price": 58.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "冬笋炒腊肉",
+    "price": 68.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "糯米酒",
+    "price": 18.0,
+    "category": "老酒"
+  },
+  {
+    "name": "藜蒿炒腊肉",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "酸辣腰花",
+    "price": 58.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "青西红柿炒鸡蛋",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "金银馒头",
+    "price": 22.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "桑叶",
+    "price": 26.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "红烧鳝鱼",
+    "price": 78.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "丽春八年",
+    "price": 48.0,
+    "category": "老酒"
+  },
+  {
+    "name": "韭黄炒蛋",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "油豆腐煲",
+    "price": 28.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "肉沫香芋丝",
+    "price": 32.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "砂锅牛蹄",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "酸菜毛豆",
+    "price": 36.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "大窑冰畅",
+    "price": 7.0,
+    "category": "饮料"
+  },
+  {
+    "name": "红烧芋艿",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "干锅花生芽",
+    "price": 38.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "酥脆虾饼",
+    "price": 29.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "地衣炒鸡蛋",
+    "price": 32.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "香椿炒鸡蛋",
+    "price": 36.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "湘酒",
+    "price": 168.0,
+    "category": "白酒"
+  },
+  {
+    "name": "炒豆芽",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "干锅小笋",
+    "price": 42.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "酸菜小笋",
+    "price": 29.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "砂锅牛排",
+    "price": 98.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "青团",
+    "price": 28.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "蒜苔炒腊肉",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "腊肉",
+    "price": 20.0,
+    "category": "加料/荤菜"
+  },
+  {
+    "name": "五花肉",
+    "price": 10.0,
+    "category": "加料/荤菜"
+  },
+  {
+    "name": "煎饺",
+    "price": 28.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "水煮腰花",
+    "price": 58.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "清蒸龙虾",
+    "price": 100.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "苦瓜炒鸡蛋",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "酸菜羊血",
+    "price": 28.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "大盘藕尖",
+    "price": 38.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "攸县香干",
+    "price": 32.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "青椒叼子鱼",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "油焖笋",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "椒盐龙虾",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "酸汤黄牛肉",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "青椒炒茄子",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "蒸地瓜",
+    "price": 28.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "古井贡酒幸福版",
+    "price": 168.0,
+    "category": "白酒"
+  },
+  {
+    "name": "老酸奶",
+    "price": 18.0,
+    "category": "饮料"
+  },
+  {
+    "name": "蜜瓜酸奶",
+    "price": 12.0,
+    "category": "饮料"
+  },
+  {
+    "name": "杨枝甘露",
+    "price": 12.0,
+    "category": "饮料"
+  },
+  {
+    "name": "椒盐土豆",
+    "price": 29.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "白切鸡",
+    "price": 48.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "酱蒜头",
+    "price": 18.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "萝卜皮",
+    "price": 15.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "红烧鸡腰",
+    "price": 68.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "干锅田鸡",
+    "price": 68.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "韭菜炒河虾",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "水煮澳舌",
+    "price": 68.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "香辣小泥鳅",
+    "price": 48.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "油泼攸县香干",
+    "price": 22.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "青椒炒油渣",
+    "price": 32.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "青椒嫩仔鱼",
+    "price": 48.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "干煸小泥鳅",
+    "price": 48.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "清炒芦笋",
+    "price": 32.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "香干炒芹菜",
+    "price": 28.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "咸鸭蛋",
+    "price": 5.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "基围虾",
+    "price": 88.0,
+    "category": "水煮系列"
+  },
+  {
+    "name": "秘制鸭头",
+    "price": 36.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "鸡米花",
+    "price": 28.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "黄豆烧鸡爪",
+    "price": 58.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "秘制老鸭",
+    "price": 78.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "三鲜蒸饺",
+    "price": 32.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "墨鱼肉丸汤",
+    "price": 68.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "千岛湖大白条",
+    "price": 59.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "羊杂汤",
+    "price": 48.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "神仙豆腐",
+    "price": 32.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "剁椒鱼头小份",
+    "price": 59.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "双椒鱼头小份",
+    "price": 59.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "开胃鱼头小份",
+    "price": 59.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "金针菇肉末蒜蓉",
+    "price": 28.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "剁椒芋艿",
+    "price": 36.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "牛肉炒饭",
+    "price": 27.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "炒面",
+    "price": 18.0,
+    "category": "主食点心"
+  },
+  {
+    "name": "豆芽炒韭菜",
+    "price": 18.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "野山菌老母鸡汤",
+    "price": 88.0,
+    "category": "汤羹系列"
+  },
+  {
+    "name": "神仙鸡",
+    "price": 88.0,
+    "category": "明档"
+  },
+  {
+    "name": "泡椒牛蛙",
+    "price": 68.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "干锅牛蛙",
+    "price": 52.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "碳烤牛蛙",
+    "price": 78.0,
+    "category": "特别推荐"
+  },
+  {
+    "name": "观音菜",
+    "price": 22.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "炒扁豆",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "文旦汁大瓶",
+    "price": 28.0,
+    "category": "饮料"
+  },
+  {
+    "name": "文旦汁小瓶",
+    "price": 10.0,
+    "category": "饮料"
+  },
+  {
+    "name": "卤鸭头",
+    "price": 8.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "卤鸭爪",
+    "price": 4.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "清炒茭白",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "香芋蒸排骨",
+    "price": 48.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "苏打水",
+    "price": 3.0,
+    "category": "饮料"
+  },
+  {
+    "name": "葱油花蛤",
+    "price": 32.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "咸肉豆腐煲",
+    "price": 32.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "生腌虾",
+    "price": 58.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "藠头炒腊肉",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "小窑果汽",
+    "price": 5.0,
+    "category": "饮料"
+  },
+  {
+    "name": "爆炒肉皮",
+    "price": 38.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "蒜泥苋菜",
+    "price": 23.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "攸县香干炒腊肉",
+    "price": 39.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "多宝鱼",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "玉兔",
+    "price": 68.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "芹菜炒鱿鱼",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "大盘山药",
+    "price": 38.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "红煨牛鞭",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "干锅笋",
+    "price": 48.0,
+    "category": "锅仔系列"
+  },
+  {
+    "name": "大蒜叶炒土猪肉",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "新鲜带壳花生",
+    "price": 26.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "干锅腊鸡",
+    "price": 68.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "南瓜藤",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "红薯叶杆子",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "鱼腥草",
+    "price": 22.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "鸭脚筋",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "豆腐鱼",
+    "price": 32.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "鸦片鱼头",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "卤鸭脖",
+    "price": 8.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "卤小甲鱼",
+    "price": 30.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "凉拌腐竹",
+    "price": 22.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "凉拌平菇",
+    "price": 22.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "清炖牛排",
+    "price": 98.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "盐水虾",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "铁板蛏子",
+    "price": 48.0,
+    "category": "明档"
+  },
+  {
+    "name": "餐巾 纸",
+    "price": 2.0,
+    "category": "饮料"
+  },
+  {
+    "name": "螺丝烧鸡爪",
+    "price": 59.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "炒响豆角",
+    "price": 27.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "葱油秋葵",
+    "price": 32.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "辣得叫牛蛙",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "蒜蓉粉丝生蚝",
+    "price": 12.0,
+    "category": "营养蒸菜"
+  },
+  {
+    "name": "水白虾",
+    "price": 48.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "砂锅猪肺",
+    "price": 38.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "泡藕尖",
+    "price": 28.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "萝卜干炒五花肉",
+    "price": 42.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "呛虾",
+    "price": 49.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "红烧杂鱼",
+    "price": 59.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "青椒炒猪皮",
+    "price": 39.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "泡椒炒地衣",
+    "price": 32.0,
+    "category": "精品小炒"
+  },
+  {
+    "name": "土匪猪肝",
+    "price": 38.0,
+    "category": "精美凉菜"
+  },
+  {
+    "name": "大白菜炒油渣",
+    "price": 28.0,
+    "category": "蔬菜"
+  },
+  {
+    "name": "杂鱼",
+    "price": 58.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "清炖牛头",
+    "price": 88.0,
+    "category": "热烈推荐"
+  },
+  {
+    "name": "椒盐豆腐鱼",
+    "price": 47.0,
+    "category": "精品小炒"
+  }
+]
