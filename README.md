@@ -1,184 +1,157 @@
-# 自动生成菜单器
+# 🍽️ 自动菜单生成器 | Auto Menu Generator
 
-一个根据金额快速生成菜单的智能工具，专门用于饭店代开发票时的菜单凑菜需求。
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
+[![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)]()
 
-## 🎯 产品特点
+> 🚀 A smart tool that quickly generates restaurant menus based on target amounts, specifically designed for invoice meal planning needs.
 
-- **快速生成**：输入金额，30秒内生成菜单
-- **智能凑菜**：AI算法自动选择菜品组合，考虑搭配合理性
-- **专业格式**：生成排版整洁、大气的Word文档
-- **操作简单**：界面简洁，妈妈可以独立操作
-- **本地部署**：数据安全，无需联网
+[中文文档](./使用说明.md) | [English](#english-version)
 
-## 🚀 快速开始
+## 🎯 核心特点 | Key Features
 
-### 环境要求
+- **⚡ 快速生成**：输入金额，30秒内智能生成菜单
+- **🧠 智能算法**：AI凑菜算法，考虑搭配合理性和价格匹配
+- **📄 专业导出**：生成排版整洁的Word文档，便于打印盖章
+- **🖥️ 简洁界面**：操作简单，任何人都能轻松使用
+- **🔒 本地部署**：数据安全，无需联网，保护隐私
+
+## 🚀 快速开始 | Quick Start
+
+### 环境要求 | Requirements
 - Python 3.7+
-- macOS系统（已适配）
+- macOS/Windows/Linux
 
-### 安装依赖
+### 安装 | Installation
 ```bash
-# 安装python-docx（用于生成Word文档）
-pip install python-docx
+# Clone the repository
+git clone https://github.com/Kateiso/自动菜单生成器.git
+cd 自动菜单生成器
 
-# 如果没有安装，程序会自动降级为文本导出
-```
+# Install dependencies
+pip install -r requirements.txt
 
-### 运行程序
-```bash
-# 方法1：直接运行启动脚本
+# Run the application
 python run.py
-
-# 方法2：运行主程序
-python src/main.py
 ```
 
-## 📱 使用说明
+### macOS 快速启动
+```bash
+# 直接双击启动文件
+./启动菜单器.command
+```
+
+## 📱 使用说明 | Usage
 
 ### 1. 输入目标金额
 在"输入目标金额"区域输入需要凑菜的目标金额
 
-### 2. 生成菜单
-点击"生成菜单"按钮，系统会自动：
-- 从菜品数据库中智能选择菜品
+### 2. 智能生成菜单
+点击"生成菜单"按钮，系统自动：
+- 从500+菜品数据库中智能选择
 - 确保总价与目标金额匹配（误差≤5元）
-- 考虑菜品搭配合理性
-- 避免重复菜品
+- 考虑菜品搭配合理性和分类多样性
+- 避免重复菜品，确保菜单丰富
 
 ### 3. 预览和调整
-- 在预览区域查看生成的菜单
-- 可以点击"重新生成"来获得不同的菜品组合
-- 支持"清空预览"重新开始
+- 实时预览生成的菜单
+- 支持"重新生成"获得不同组合
+- 可清空重新开始
 
 ### 4. 导出和保存
-- **导出Word**：生成专业的Word文档，便于打印盖章
-- **保存记录**：保存菜单记录，便于查询和重复使用
+- **Word导出**：生成专业Word文档
+- **历史记录**：保存菜单便于查询复用
 
-## 🏗️ 项目结构
+## 🏗️ 项目结构 | Project Structure
 
 ```
-自动生成菜单器/
-├── src/                    # 源代码
-│   ├── main.py            # 主程序入口
-│   ├── gui/               # GUI界面模块
-│   │   ├── __init__.py
-│   │   └── main_window.py # 主窗口界面
-│   ├── algorithm/         # 凑菜算法模块
-│   │   ├── __init__.py
-│   │   └── menu_generator.py # 智能凑菜算法
-│   ├── export/            # 导出模块
-│   │   ├── __init__.py
-│   │   └── word_exporter.py # Word文档导出
-│   └── database/          # 数据管理模块
-├── data/                  # 数据文件
-│   ├── dishes.json        # 菜品数据库
-│   └── history.json       # 历史记录
-├── templates/             # Word模板
-├── docs/                  # 文档
-│   └── PRD.md            # 产品需求文档
-├── run.py                 # 启动脚本
-└── README.md              # 项目说明
+自动菜单生成器/
+├── src/                    # 源代码 | Source code
+│   ├── main.py            # 主程序入口 | Main entry
+│   ├── gui/               # GUI界面模块 | GUI module
+│   ├── algorithm/         # 智能算法模块 | Algorithm module
+│   └── export/            # 导出模块 | Export module
+├── data/                  # 数据文件 | Data files
+│   ├── dishes.json        # 菜品数据库 | Dishes database
+│   └── history.json       # 历史记录 | History records
+├── docs/                  # 文档 | Documentation
+├── requirements.txt       # 依赖列表 | Dependencies
+├── LICENSE               # 许可证 | License
+└── README.md             # 项目说明 | Project description
 ```
 
-## 🔧 技术架构
+## 🔧 技术架构 | Technical Architecture
 
-### 核心技术栈
-- **GUI框架**：Python + tkinter（原生，无额外依赖）
-- **算法引擎**：智能凑菜算法，支持多种策略
-- **文档生成**：python-docx（Word文档）
-- **数据存储**：JSON格式，本地文件存储
+### 核心技术栈 | Tech Stack
+- **GUI**: Python + tkinter（跨平台原生界面）
+- **算法**: 智能凑菜算法，多策略生成
+- **文档生成**: python-docx（Word文档）
+- **数据存储**: JSON本地存储
 
-### 算法特点
-- **多策略生成**：平衡策略、分类策略、价格优化策略
-- **智能评估**：综合考虑价格匹配度、菜品数量、分类多样性
+### 算法特点 | Algorithm Features
+- **多策略生成**：平衡、分类、价格优化策略
+- **智能评估**：综合价格匹配度、数量、分类多样性
 - **自动优化**：支持菜单优化和菜品替换
-- **容错处理**：多种策略确保总能生成菜单
+- **容错处理**：确保总能生成合理菜单
 
-## 📊 菜品数据库
+## 📊 性能指标 | Performance
 
-### 数据结构
-```json
-{
-  "name": "菜品名称",
-  "price": 价格,
-  "category": "分类"
-}
-```
+- **生成速度**: ≤ 30秒
+- **金额精度**: 误差 ≤ 5元
+- **菜品范围**: 10-20道菜品
+- **分类覆盖**: 热菜、素菜、主食、饮品等
 
-### 分类体系
-- 热菜：主要菜品
-- 素菜：蔬菜类
-- 主食：米饭、面条等
-- 饮品：饮料、酒水等
+## 🤝 贡献指南 | Contributing
 
-### 数据来源
-- 从美团管家统一导出
-- 支持500道菜品
-- 价格相对稳定，无需频繁维护
+欢迎提交 Issue 和 Pull Request！
 
-## 🎨 界面设计
+1. Fork 项目
+2. 创建功能分支 (`git checkout -b feature/AmazingFeature`)
+3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
+4. 推送到分支 (`git push origin feature/AmazingFeature`)
+5. 创建 Pull Request
 
-### 设计原则
-- **简洁明了**：操作步骤最少化
-- **直观易用**：妈妈可以独立操作
-- **信息清晰**：重要信息突出显示
-- **响应及时**：操作反馈及时
+## 📄 许可证 | License
 
-### 主要功能区域
-1. **金额输入区**：输入目标金额，一键生成
-2. **菜单预览区**：实时预览生成的菜单
-3. **操作按钮区**：重新生成、导出、保存等
-4. **状态显示区**：显示当前状态和操作结果
+本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情
 
-## 🔄 工作流程
+## 📞 联系方式 | Contact
 
-```
-输入金额 → 智能凑菜 → 预览菜单 → 调整优化 → 导出Word → 保存记录
-```
-
-## 📈 性能指标
-
-- **生成速度**：≤ 30秒
-- **金额匹配度**：误差 ≤ 5元
-- **菜品数量**：适中合理（10-20道）
-- **分类多样性**：覆盖多个分类
-- **用户满意度**：≥ 90%
-
-## 🚧 开发计划
-
-### MVP版本（当前）
-- ✅ 基础界面
-- ✅ 智能凑菜算法
-- ✅ 菜单预览
-- ✅ Word导出
-- ✅ 历史记录
-
-### 优化版本（计划中）
-- 🔄 菜品搭配优化
-- 🔄 抹零功能
-- 🔄 模板美化
-- 🔄 性能优化
-
-### 完整版本（未来）
-- 📋 菜品管理界面
-- 📋 高级算法配置
-- 📋 批量生成功能
-- 📋 网页版本
-
-## 🤝 贡献指南
-
-欢迎提交Issue和Pull Request来改进这个项目！
-
-## 📄 许可证
-
-本项目仅供学习和个人使用。
-
-## 📞 联系方式
-
-如有问题或建议，请通过以下方式联系：
-- 提交GitHub Issue
-- 发送邮件至项目维护者
+- 项目维护者: Kateiso
+- 问题反馈: [GitHub Issues](https://github.com/Kateiso/自动菜单生成器/issues)
 
 ---
 
-**让妈妈的工作更轻松，让菜单生成更智能！** 🍽️✨
+## English Version
+
+### 🎯 About
+
+Auto Menu Generator is an intelligent tool designed to quickly generate restaurant menus based on target amounts. Perfect for restaurant invoice meal planning scenarios.
+
+### ✨ Features
+
+- **Fast Generation**: Generate menus within 30 seconds
+- **Smart Algorithm**: AI-powered dish selection with reasonable pairing
+- **Professional Export**: Generate well-formatted Word documents
+- **Simple Interface**: Easy to use for everyone
+- **Local Deployment**: Secure and private, no internet required
+
+### 🚀 Quick Start
+
+```bash
+git clone https://github.com/Kateiso/自动菜单生成器.git
+cd 自动菜单生成器
+pip install -r requirements.txt
+python run.py
+```
+
+### 🔧 Tech Stack
+
+- **Frontend**: Python + tkinter
+- **Algorithm**: Smart menu generation with multiple strategies
+- **Export**: python-docx for Word document generation
+- **Storage**: Local JSON file storage
+
+---
+
+**让菜单生成更智能！| Making menu generation smarter!** 🍽️✨
